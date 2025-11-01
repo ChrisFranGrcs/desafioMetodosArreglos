@@ -1,0 +1,41 @@
+body
+{
+    background-color: aliceblue;
+}
+hr
+{
+    color: cadetblue;
+}
+button
+{
+    background-color: cadetblue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px;
+    box-shadow: 3px 3px 2px lightblue;
+}
+button:hover
+{
+    background-color: rgb(87, 145, 147);
+}
+
+/*********************************************************/
+
+.container
+{
+    display: flex;
+}
+.out
+{
+    justify-content: space-between;
+}
+.out-tasks
+{
+    flex-direction: column;
+}
+.card
+{
+    justify-content: start;
+    gap: 10px;
+}
