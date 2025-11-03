@@ -8,11 +8,12 @@
 </head>
 <body>
     <h1>Todo List</h1>
-    <hr>
-    <label>Nueva tarea <input id="addTask" type="text"></label>
-    <button>Agregar</button>
+    <!--hr-->
+    <label>Nueva tarea <input id="addTask" type="text" onfocus="this.value=''"></label>
+    <button class="btn btn--add">Agregar</button>
     <div class="out container">
-        <p id="total">Total: </p>
+        <p>Total: <span id="total"></span> </p>
+        <p>Realizadas: <span id="realizadas"></span></p>
         <div class="out-tasks container">
             <div class="card container">
                 <h3>Id</h3> <h3>Tarea</h3>
